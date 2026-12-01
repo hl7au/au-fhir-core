@@ -1,6 +1,6 @@
 <div class="stu-note" markdown="1">
 
-#### AU Core 3.0.0-preview1 for Testing
+**AU Core 3.0.0-preview1 for Testing**
 
 This December 2026 preview snapshot incorporates the normative changes from AU Core 3.0.0-ballot1. This snapshot supports testing of AU Core 3.0.0 prior to publication.
 
