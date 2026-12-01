@@ -1,11 +1,13 @@
 == Suppressed Messages ==
 
-# === ERROR 01: INHERITED FROM FHIR TOOLING: The path-image-source IG parameter is not yet included in the published version of the ig-parameters Codes ValueSet published in the FHIR Tooling Extensions IG. These errors are expected until an updated version of the FHIR Tooling Extensions IG is available. See discussion on Zulip: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/IG.20publisher.203.2E0.2E7.3A.20new.20build.20error.
-The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
-The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), and a code is required from this value set (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
-
-# === ERROR 02: Example uses an AMT Trade Product concept to represent a branded medication with no strength or form. Since AMT v4, Trade Products are product names (qualifier values), not medicinal products, so the IG Publisher does not accept them as medication codes. These errors are expected until this is resolved. See discussion on Zulip:https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/New.20Medication.20terminology.20error/with/644627126.
+# === ERROR 01: Example uses an AMT Trade Product concept to represent a branded medication with no strength or form. Since AMT v4, Trade Products are product names (qualifier values), not medicinal products, so the IG Publisher does not accept them as medication codes. These errors are expected until this is resolved. See discussion on Zulip:https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/New.20Medication.20terminology.20error/with/644627126.
 The SNOMED CT code 4445011000036103 ('Chlorsig') is not a medicinal product (its semantic tag is 'product name'), so it is not a medication
+
+# === ERROR 02: INHERITED FROM FHIR TOOLING: The path-image-source IG parameter is not yet included in the published version of the ig-parameters Codes ValueSet published in the FHIR Tooling Extensions IG. These errors are expected until an updated version of the FHIR Tooling Extensions IG is available. See discussion on Zulip: https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/IG.20publisher.203.2E0.2E7.3A.20new.20build.20error.
+ImplementationGuide/hl7.fhir.au.core: ImplementationGuide.definition.extension[13].extension[0].value.ofType(code): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+ImplementationGuide/hl7.fhir.au.core: ImplementationGuide.definition.extension[13].extension[0].value.ofType(code): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
+ImplementationGuide/hl7.fhir.au.core: ImplementationGuide.definition.extension[14].extension[0].value.ofType(code): The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'
+ImplementationGuide/hl7.fhir.au.core: ImplementationGuide.definition.extension[14].extension[0].value.ofType(code): The value provided ('path-image-source') was not found in the value set 'ig-parameters Codes ValueSet' (http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0), and a code is required from this value set  (error message = The System URI could not be determined for the code 'path-image-source' in the ValueSet 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0'; The provided code '#path-image-source' was not found in the value set 'http://hl7.org/fhir/tools/ValueSet/ig-parameters|1.3.0')
 
 # === WARNING 01: These are warnings for publication artefacts not used in HL7 AU specifications at this time and are accepted by the AU FHIR WG. ===
 The HTML fragment 'ip-statements.xhtml' is not included anywhere in the produced implementation guide
@@ -90,8 +92,8 @@ Reference to deprecated ValueSet http://hl7.org/fhir/5.0/ValueSet/jurisdiction|5
 
 # === INFORMATION 03: These issues are known FHIR standard and Extension Pack future version and current deprecations. ===
 The discriminator type 'pattern' is deprecated in R5+. For future compatibility, you could consider using type=value with a pattern[x] instead (if this is not an inherited slicing) 
-The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.0 is deprecated with the note: 'Use additionalBinding extension or element instead'
-The extension http://hl7.org/fhir/StructureDefinition/regex|5.4.0 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
+The extension http://hl7.org/fhir/StructureDefinition/elementdefinition-maxValueSet|5.4.1 is deprecated with the note: 'Use additionalBinding extension or element instead'
+The extension http://hl7.org/fhir/StructureDefinition/regex|5.4.1 is deprecated with the note: 'This was deprecated in favor of using a constraint on the element using FHIRPath, since constraints allow for the provision of a human readable message associated with the regex'
 
 # === INFORMATION 04: Example intentionally demonstrates inclusion of an allowed value that is not part of the defined slices.  ===
 This element does not match any known slice defined in the profile http://hl7.org.au/fhir/core/StructureDefinition/au-core-patient|3.0.0-preview1 (this may not be a problem, but you should check that it's not intended to match a slice) 
@@ -105,7 +107,7 @@ This element does not match any known slice defined in the profile http://hl7.or
 This element does not match any known slice defined in the profile http://hl7.org.au/fhir/core/StructureDefinition/au-core-heartrate|3.0.0-preview1 (this may not be a problem, but you should check that it's not intended to match a slice)
 
 # === INFORMATION 07: Information about the use of standard CapabilityStatementExpectation extension in additional contexts to fully express intended capabilities; see FHIR-12419. ===
-This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/capabilitystatement-search-parameter-combination|5.4.0 (this may not be a problem, but you should check that it's not intended to match a slice)
+This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/capabilitystatement-search-parameter-combination|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
 
 # === INFORMATION 08: The use of the obligation extension generates multiple slicing information messages in the snapshot. This extension is reused across many resources in leading to repeated validation messages that do not appear to indicate an actual problem. Other IGs that are using obligations (e.g. IPS, IPA, EPS) show the same set of QA "element does not match any known slice" slicing information messages that have been accepted for publication (see https://chat.fhir.org/#narrow/channel/179252-IG-creation/topic/Obligations.20extension.20does.20not.20meet.20slice/with/553529895). ===
 This element does not match any known slice defined in the profile http://hl7.org/fhir/StructureDefinition/obligation|5.4.1 (this may not be a problem, but you should check that it's not intended to match a slice)
@@ -174,6 +176,4 @@ Reference to external CodeSystem http://terminology.hl7.org/CodeSystem/v3-RoleCo
 # === INFORMATION 14: INHERITED FROM FHIR STANDARD: The terminology binding on the choice element is inherited from FHIR R4 and is only applicable to the CodeableConcept type. The binding has no effect on the Reference type. This message does not indicate an issue with the AU Core profiles. ===
 The Binding on the type slicer MedicationDispense.medication[x] applies to all its slices, but it only makes sense for some of its types, so it has no effect on the slices for Reference
 The Binding on the type slicer MedicationRequest.medication[x] applies to all its slices, but it only makes sense for some of its types, so it has no effect on the slices for Reference
-The Binding on the type slicer MedicationStatement.medication[x] applies to all its slices, but it only makes sense for some of its types, so it has no effect on the slices for Reference
-
-
+The Binding on the type slicer MedicationStatement.medication[x] applies to all its slices, but it only makes sense for some of its types, so it has no effect on the slices for Reference  
