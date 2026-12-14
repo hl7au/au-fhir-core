@@ -25,7 +25,7 @@ Australian Medicines Terminology (AMT) is the national terminology for identific
 The AMT is published monthly to include new items on the Australian Register of Therapeutic Goods from the TGA, as well as items listed on the Pharmaceutical Benefits Scheme. 
 The AMT is published as part of SNOMED CT-AU (Australian edition of SNOMED CT) and can be downloaded in a variety of formats from the [National Clinical Terminology Service (NCTS)](https://www.healthterminologies.gov.au/). For more information on using SNOMED CT-AU in FHIR, see the guidance defined in AU Base [SNOMED CT Australian Edition](https://build.fhir.org/ig/hl7au/au-fhir-base/generalguidance.html#snomed-ct-australian-edition).
 
-In addition to the medication code, the majority of use cases support exchange of structured medicine information as separate data elements covering brand name, generic name, item form and strength, ingredient strength and manufacturer. These data elements can be supported as coded, or text, and systems are likely to use a combination of coded and text elements when constructing a Medication resource.
+In addition to the medication code, the majority of use cases support exchange of structured medicine information as separate data elements covering brand name, generic name, item form and strength, ingredient strength and manufacturer. These data elements can be supported as coded, or text, and systems are likely to use a combination of coded and text elements when constructing a Medication resource. The example resources in this guidance demonstrate how elements can be populated across different scenarios. They are informative only and are not intended as implementation recommendations.
 
 The guidance for how to support coded or text identification of medicinal products is summarised below: 
 
@@ -107,9 +107,9 @@ The guidance for how to support coded or text identification of medicinal produc
                   }
                 }
               ],
-              "system": "http://pbs.gov.au/code/item",
-              "code": "02647H",
-              "display": "BENZYLPENICILLIN"
+              "system": "http://snomed.info/sct",
+              "code": "78507004",
+              "display": "Benzylpenicillin"
             },
             {
               "extension": [
