@@ -23,6 +23,15 @@ input-cache/
 /node_modules
 /terms
 
+# Standard IG Publisher scripts
+#####################
+_gencontinuous.bat
+_gencontinuous.sh
+_genonce-txselector.bat
+_genonce.bat
+_genonce.sh
+_updatePublisher.bat
+_updatePublisher.sh
 
 # Windows generated files #
 ###########################
