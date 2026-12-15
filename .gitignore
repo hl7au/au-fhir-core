@@ -23,6 +23,8 @@ input-cache/
 /node_modules
 /terms
 
+# Local scripts
+/.github/scripts/
 
 # Windows generated files #
 ###########################
