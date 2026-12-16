@@ -25,13 +25,8 @@ input-cache/
 
 # Standard IG Publisher scripts
 #####################
-_gencontinuous.bat
-_gencontinuous.sh
-_genonce-txselector.bat
-_genonce.bat
-_genonce.sh
-_updatePublisher.bat
-_updatePublisher.sh
+*.sh
+*.bat
 
 # Windows generated files #
 ###########################
