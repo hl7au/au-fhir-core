@@ -23,7 +23,7 @@ input-cache/
 /node_modules
 /terms
 
-# Standard IG Publisher scripts
+# Shell and batch scripts
 #####################
 *.sh
 *.bat
