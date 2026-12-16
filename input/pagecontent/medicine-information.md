@@ -13,7 +13,7 @@ AU Core defines the following profiles:
 
 It is anticipated that future releases of AU Core will define profiles of MedicationAdministration (with AU Core Medication) to support medication chart and other administration use cases.
 
-The guidance below addresses how medicinal product identification can be structured in FHIR conformant to AU Core.
+The guidance below addresses how medicinal product identification can be structured in FHIR conformant to AU Core. The examples in this guidance demonstrate how elements can be populated across different scenarios. They are informative only and are not intended as implementation recommendations.
 
 ### Medicinal Product Identification
 
@@ -107,9 +107,9 @@ The guidance for how to support coded or text identification of medicinal produc
                   }
                 }
               ],
-              "system": "http://pbs.gov.au/code/item",
-              "code": "02647H",
-              "display": "BENZYLPENICILLIN"
+              "system": "http://snomed.info/sct",
+              "code": "78507004",
+              "display": "Benzylpenicillin"
             },
             {
               "extension": [
